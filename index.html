@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Te Apoyamos SAS</title>
-  <!-- Enlace al archivo CSS -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,16 +17,18 @@
   <!-- Menú -->
   <nav>
     <ul>
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Servicios</a></li>
-      <li><a href="#">Profesionales</a></li>
-      <li><a href="#">Contacto</a></li>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#profesionales">Profesionales</a></li>
+      <li><a href="#requerimientos">Requerimientos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
     </ul>
   </nav>
 
   <!-- Cuerpo -->
   <main>
-    <section>
+    <!-- Inicio -->
+    <section id="inicio">
       <h2>Sobre nosotros</h2>
       <p>
         La firma de abogados <strong>Te Apoyamos SAS</strong> está conformada por un equipo de profesionales
@@ -35,7 +36,8 @@
       </p>
     </section>
 
-    <section>
+    <!-- Servicios -->
+    <section id="servicios">
       <h2>Servicios</h2>
       <ul>
         <li>Asesoría legal empresarial</li>
@@ -45,20 +47,50 @@
       </ul>
     </section>
 
-    <section>
-      <h2>Requerimientos del sistema web</h2>
+    <!-- Profesionales -->
+    <section id="profesionales">
+      <h2>Profesionales</h2>
       <p>
-        El sistema debe permitir mostrar información de la firma, registrar hojas de vida,
-        gestionar procesos legales y garantizar seguridad y respaldo de datos.
+        El equipo de <strong>Te Apoyamos SAS</strong> está conformado por abogados especializados en
+        diferentes áreas del derecho, con presencia en distintas regiones del país.
       </p>
+    </section>
+
+    <!-- Requerimientos y Solución -->
+    <section id="requerimientos">
+      <h2>Requerimientos del sistema web</h2>
+      <p>El sistema debe cumplir con los siguientes aspectos:</p>
+      <ul>
+        <li>Mostrar información de la firma, sus servicios y trayectoria.</li>
+        <li>Permitir el registro de hojas de vida de profesionales interesados.</li>
+        <li>Gestionar procesos legales con datos de clientes y avances.</li>
+        <li>Garantizar la seguridad y el respaldo de los datos.</li>
+      </ul>
+
+      <h2>Solución propuesta</h2>
+      <p>
+        La página web desarrollada en HTML5 y CSS representa el primer paso hacia la solución solicitada 
+        por la firma <strong>Te Apoyamos SAS</strong>. En esta versión inicial se incluye un espacio informativo 
+        sobre la empresa, sus servicios, profesionales y datos de contacto, con diseño adaptable a distintos 
+        dispositivos. A futuro, el sistema se podrá ampliar con formularios para el registro de hojas de vida, 
+        módulos de gestión de procesos y medidas de seguridad para protección de la información.
+      </p>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Email: info@teapoyamossas.com</p>
+      <p>Teléfono: +57 300 123 4567</p>
     </section>
   </main>
 
   <!-- Pie de página -->
   <footer>
     <p>© 2025 Te Apoyamos SAS - Todos los derechos reservados</p>
-    <p>Contacto: info@teapoyamossas.com</p>
   </footer>
 
 </body>
 </html>
+
+
