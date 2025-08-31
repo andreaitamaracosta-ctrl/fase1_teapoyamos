@@ -3,94 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Te Apoyamos SAS</title>
+  <title>Fase 1 - Desarrollo Web</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- Encabezado -->
   <header>
-    <h1>Te Apoyamos SAS</h1>
-    <p>Asesoría legal y apoyo profesional</p>
+    <h1>Firma Legal - Prototipo Web</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#profesionales">Profesionales</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- Menú -->
-  <nav>
-    <ul>
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#profesionales">Profesionales</a></li>
-      <li><a href="#requerimientos">Requerimientos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
-
-  <!-- Cuerpo -->
   <main>
-    <!-- Inicio -->
+    <!-- Sección Inicio -->
     <section id="inicio">
-      <h2>Sobre nosotros</h2>
-      <p>
-        La firma de abogados <strong>Te Apoyamos SAS</strong> está conformada por un equipo de profesionales
-        que brindan asesoría legal y apoyo en la toma de decisiones para organizaciones y personas.
-      </p>
+      <h2>Bienvenidos</h2>
+      <p>Este sistema web es un prototipo que busca apoyar la gestión de una firma legal, facilitando el registro de profesionales, clientes y procesos legales de forma segura.</p>
     </section>
 
-    <!-- Servicios -->
+    <!-- Sección Servicios -->
     <section id="servicios">
-      <h2>Servicios</h2>
+      <h2>Requerimientos Funcionales</h2>
       <ul>
-        <li>Asesoría legal empresarial</li>
-        <li>Gestión de procesos jurídicos</li>
-        <li>Noticias de interés legal</li>
-        <li>Registro de hojas de vida</li>
+        <li>Mostrar información de la firma y los servicios ofrecidos.</li>
+        <li>Registrar hojas de vida de profesionales interesados.</li>
+        <li>Permitir contacto con la firma a través de un formulario.</li>
+        <li>Gestionar procesos legales con la información de los clientes.</li>
+        <li>Garantizar seguridad y respaldo de los datos registrados.</li>
       </ul>
     </section>
 
-    <!-- Profesionales -->
+    <!-- Sección Profesionales -->
     <section id="profesionales">
-      <h2>Profesionales</h2>
-      <p>
-        El equipo de <strong>Te Apoyamos SAS</strong> está conformado por abogados especializados en
-        diferentes áreas del derecho, con presencia en distintas regiones del país.
-      </p>
-    </section>
-
-    <!-- Requerimientos y Solución -->
-    <section id="requerimientos">
-      <h2>Requerimientos del sistema web</h2>
-      <p>El sistema debe cumplir con los siguientes aspectos:</p>
+      <h2>Información a Registrar</h2>
+      <p>El sistema debe permitir registrar y manejar la siguiente información:</p>
       <ul>
-        <li>Mostrar información de la firma, sus servicios y trayectoria.</li>
-        <li>Permitir el registro de hojas de vida de profesionales interesados.</li>
-        <li>Gestionar procesos legales con datos de clientes y avances.</li>
-        <li>Garantizar la seguridad y el respaldo de los datos.</li>
+        <li><b>Hojas de vida de profesionales:</b> Nombre completo, Cédula, Correo electrónico, Teléfono, Especialidad, Experiencia laboral.</li>
+        <li><b>Clientes:</b> Nombre completo, Número de identificación, Teléfono, Correo electrónico, Tipo de proceso legal.</li>
       </ul>
 
-      <h2>Solución propuesta</h2>
+      <h2>Propuesta de Solución</h2>
       <p>
-        La página web desarrollada en HTML5 y CSS representa el primer paso hacia la solución solicitada 
-        por la firma <strong>Te Apoyamos SAS</strong>. En esta versión inicial se incluye un espacio informativo 
-        sobre la empresa, sus servicios, profesionales y datos de contacto, con diseño adaptable a distintos 
-        dispositivos. A futuro, el sistema se podrá ampliar con formularios para el registro de hojas de vida, 
-        módulos de gestión de procesos y medidas de seguridad para protección de la información.
+        La página web integra secciones de información institucional, servicios y un formulario para el registro de hojas de vida. 
+        Este primer prototipo muestra cómo se manejarán los datos básicos que más adelante podrán almacenarse en una base de datos segura.
       </p>
+
+      <h2>Formulario de Registro de Hojas de Vida</h2>
+      <form>
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="cedula">Cédula:</label>
+        <input type="text" id="cedula" name="cedula" required><br><br>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono"><br><br>
+
+        <label for="especialidad">Especialidad:</label>
+        <input type="text" id="especialidad" name="especialidad"><br><br>
+
+        <label for="experiencia">Experiencia laboral:</label>
+        <textarea id="experiencia" name="experiencia"></textarea><br><br>
+
+        <button type="submit">Registrar</button>
+      </form>
     </section>
 
-    <!-- Contacto -->
+    <!-- Sección Contacto -->
     <section id="contacto">
       <h2>Contacto</h2>
-      <p>Email: info@teapoyamossas.com</p>
+      <p>Correo: contacto@firmalegal.com</p>
       <p>Teléfono: +57 300 123 4567</p>
     </section>
   </main>
 
-  <!-- Pie de página -->
   <footer>
-    <p>© 2025 Te Apoyamos SAS - Todos los derechos reservados</p>
+    <p>© 2025 Firma Legal - Prototipo académico</p>
   </footer>
-
 </body>
 </html>
-
-
